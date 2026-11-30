@@ -1,0 +1,96 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Physio Jus · Tinta y oro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#14120E;--oro:#D6B56A;--papel:#FAF8F3;--blanco:#FFFFFF;--gris:#5F5A50;--borde:#8A8478;--wa:#25D366;--wa-text:#0B2E1A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.5;background:var(--papel);color:var(--tinta);-webkit-font-smoothing:antialiased}
+.app{max-width:390px;margin:0 auto;padding-bottom:96px}
+a{color:inherit}
+.band{background:var(--tinta);color:#F3EFE6;padding:16px 20px 20px}
+.brandrow{display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border:1px solid #3A342A;border-radius:10px;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:var(--oro);font-size:18px}
+.brand{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:19px;letter-spacing:.12em}
+.brand b{color:var(--oro);font-weight:600}
+.brand small{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.18em;color:#BDB5A4;font-weight:500}
+.who{display:flex;align-items:center;gap:14px;margin-top:16px}
+.photo{width:64px;height:64px;border-radius:50%;flex:none;background:linear-gradient(135deg,#3A342A,#5A4E38);border:2px solid var(--oro);display:grid;place-items:center;font-size:11px;color:#BDB5A4;text-align:center}
+.who h2{font-size:17px;font-weight:600;color:#fff}
+.who p{font-size:14px;color:#D9D2C2}
+.hero{padding:20px 20px 4px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:34px;line-height:1.05}
+h1 em{font-style:italic;color:#8A6A24}
+.lead{margin-top:8px;font-size:16px;color:var(--gris)}
+.lead b{color:var(--tinta)}
+h3{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:24px 20px 10px}
+.days{display:flex;gap:8px;padding:0 20px;overflow-x:auto}
+.day{flex:none;min-width:64px;min-height:56px;padding:8px 10px;border-radius:12px;border:1.5px solid var(--borde);background:var(--blanco);text-align:center;font-size:14px;color:var(--gris)}
+.day b{display:block;font-size:16px;color:var(--tinta)}
+.day.on{background:var(--tinta);border-color:var(--tinta);color:#D9D2C2}
+.day.on b{color:var(--oro)}
+.slots{margin:12px 20px 0;background:var(--blanco);border:1px solid #E4DED2;border-radius:16px;padding:14px}
+.grp{font-size:14px;font-weight:600;color:var(--gris);margin:2px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.grid:last-child{margin-bottom:0}
+.slot{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;border:1.5px solid var(--borde);font-weight:600;font-size:15px;text-decoration:none;background:var(--blanco)}
+.note{margin:8px 20px 0;font-size:14px;color:var(--gris)}
+.card{margin:0 20px;background:var(--blanco);border:1px solid #E4DED2;border-radius:16px;padding:4px 16px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #EDE8DE}
+.row:last-child{border:0}
+.row h4{font-size:16px;font-weight:600}
+.row p{font-size:14px;color:var(--gris)}
+.price{font-weight:700;white-space:nowrap}
+.small{margin:8px 20px 0;font-size:14px;color:var(--gris)}
+.text{margin:0 20px;font-size:16px;color:var(--tinta)}
+.text li{margin-left:20px;margin-bottom:4px}
+.text p{margin-bottom:6px}
+.text .muted{color:var(--gris);font-size:14px}
+.link{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+footer{margin:28px 20px 0;padding-top:16px;border-top:1px solid #E4DED2;font-size:14px;color:var(--gris)}
+.bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:390px;padding:10px 20px 22px;background:linear-gradient(transparent,var(--papel) 30%)}
+.bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;background:var(--wa);color:var(--wa-text);font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+</style></head><body><div class="app">
+<div class="band">
+  <div class="brandrow"><div class="logo">PJ</div><div class="brand">PHYSIO <b>JUS</b><small>KINETIC PERFORMANCE</small></div></div>
+  <div class="who"><div class="photo">Foto</div><div><h2>Nombre Apellido</h2><p>Fisioterapeuta, Universidad X<br>T.P. 00000</p></div></div>
+</div>
+<div class="hero">
+  <h1>Fisioterapia <em>en tu casa</em>, en Cali.</h1>
+  <p class="lead">Sesiones de 60 min desde <b>$90.000</b>. Domicilio sin recargo en Cali.</p>
+</div>
+
+<h3>Horas libres esta semana</h3>
+<div class="days">
+  <a class="day on">lun<b>1 dic</b></a><a class="day">mar<b>2 dic</b></a><a class="day">mié<b>3 dic</b></a><a class="day">jue<b>4 dic</b></a><a class="day">vie<b>5 dic</b></a>
+</div>
+<div class="slots">
+  <div class="grp">Mañana</div>
+  <div class="grid"><a class="slot" href="#">8:30 a. m.</a><a class="slot" href="#">10:00 a. m.</a></div>
+  <div class="grp">Tarde</div>
+  <div class="grid"><a class="slot" href="#">2:00 p. m.</a><a class="slot" href="#">5:00 p. m.</a><a class="slot" href="#">6:30 p. m.</a></div>
+</div>
+<p class="note">Toca una hora y me escribes por WhatsApp. Te confirmo según tu barrio.</p>
+
+<h3>Servicios y precios</h3>
+<div class="card">
+  <div class="row"><div><h4>Valoración inicial</h4><p>60 min · evaluación y plan de tratamiento</p></div><span class="price">$90.000</span></div>
+  <div class="row"><div><h4>Rehabilitación</h4><p>60 min</p></div><span class="price">$90.000</span></div>
+  <div class="row"><div><h4>Descarga muscular</h4><p>60 min · deportistas</p></div><span class="price">$95.000</span></div>
+  <div class="row"><div><h4>Paquete 4 sesiones</h4><p>$81.250 cada una · úsalo en 30 días</p></div><span class="price">$325.000</span></div>
+</div>
+<p class="small">Precios vigentes desde dic. 2026.</p>
+
+<h3>Tu primera visita</h3>
+<div class="text"><ul><li>Hablamos de tu historia y tu dolor o lesión.</li><li>Pruebas de movimiento y fuerza.</li><li>Primer tratamiento y plan de sesiones.</li></ul><p class="muted">Ten a mano exámenes o fórmulas médicas y usa ropa cómoda.</p></div>
+
+<h3>Dónde atiendo</h3>
+<div class="text"><p>Domicilio en: Barrio A, Barrio B, Barrio C, Barrio D.</p><p>Consultorio: Dirección, Cali · <a class="link" href="#">Ver en Google Maps</a></p></div>
+
+<h3>Pagos y cambios</h3>
+<div class="text"><p>Nequi, Daviplata, transferencia o efectivo.</p><p>Cambia o cancela con X horas de anticipación.</p></div>
+
+<h3>Sígueme</h3>
+<div class="text"><a class="link" href="#">Instagram @usuario</a></div>
+
+<footer>Nombre Apellido · Fisioterapeuta, Universidad X · T.P. 00000<br><a class="link" href="#">Aviso de privacidad</a></footer>
+<div class="bar"><a href="#">Escribir por WhatsApp</a></div>
+</div></body></html>
