@@ -1,0 +1,219 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Physio Jus: propuestas de estilo</title><style>
+/* Alex's design tokens: the only place a color, font, size, spacing or radius is defined.
+   Every HTML page inlines this file. Grows one pick at a time (METHOD.md). The reading floor
+   comes from Alex's pick of his Obsidian reading settings (rules.md, 2026-10-31). */
+:root {
+  --color-page: #fcfcfb;
+  --color-text: #1f1f1e;
+  --color-muted: #5e5d58;
+  --color-line: #dadad9;
+  --color-head: #f0f0ef;
+  --color-link: #184f95;
+  --font-text: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-code: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --size-text: 17px;
+  --size-code: 0.875em;
+  --size-h1: 1.75em;
+  --size-h2: 1.35em;
+  --size-h3: 1.1em;
+  --weight-head: 600;
+  --line-text: 1.6;
+  --line-head: 1.25;
+  --line-table: 1.45;
+  --measure: 36.5em;
+  --border-thin: 1px;
+  --border-quote: 3px;
+  --space-page: 1.5rem;
+  --space-page-top: 2rem;
+  --space-page-end: 4rem;
+  --space-block: 1em;
+  --space-item: 0.25em;
+  --space-h1-end: 0.75em;
+  --space-h2-start: 2em;
+  --space-h3-start: 1.5em;
+  --space-head-end: 0.5em;
+  /* Comparison cards (.compare in base.css): two per row on a laptop, one on a phone. */
+  --compare-min: 34em;
+  --compare-max: 76em;
+  --compare-col-max: 37em;
+  --space-compare: 2em;
+  --space-card: 1.25em;
+  /* Components (picked 2026-11-26, rules.md): tables, cards, labels and buttons sit on a white
+     surface with rounded corners and a faint shadow. Prose keeps the reading values above. */
+  --color-surface: #ffffff;
+  --radius: 8px;
+  --radius-small: 6px;
+  --shadow-surface: 0 1px 2px color-mix(in srgb, var(--color-text) 7%, transparent);
+  --weight-medium: 500;
+  --size-ui: 0.92em;
+  --size-small: 0.82em;
+  --size-column-head: 0.87em;
+  --line-ui: 1.45;
+  --space-row-y: 0.55em;
+  --space-row-x: 0.9em;
+  --space-label-y: 0.1em;
+  --space-label-x: 0.55em;
+  --space-button-y: 0.3em;
+  --space-button-x: 0.8em;
+  --link-underline: color-mix(in srgb, var(--color-link) 35%, transparent);
+  --link-offset: 0.18em;
+  /* Status colors: only for a status, always next to its word (rules.md). Each text color
+     keeps at least 4.5:1 contrast on its tint. */
+  --status-ok: #2f7d4f;
+  --status-ok-bg: #eef6f0;
+  --status-run: #2b63b0;
+  --status-run-bg: #edf3fb;
+  --status-ask: #8a5208;
+  --status-ask-bg: #fdf4e6;
+  --status-block: #b3362f;
+  --status-block-bg: #fbeeed;
+  /* Diagrams (rules.md): boxes are gray and their shape says the kind; one focus color marks
+     what the diagram is about. The focus hue stays away from every status hue. */
+  --diagram-line: #5e5d58;
+  --diagram-fill: #ffffff;
+  --diagram-focus: #8e3f7f;
+  --diagram-focus-bg: #f8eef6;
+  --diagram-focus-width: 2.5px;
+}
+/* The reading floor every HTML page inlines after tokens.css. Values come only from tokens. */
+html { color-scheme: light; }
+body {
+  margin: 0;
+  padding: var(--space-page-top) var(--space-page) var(--space-page-end);
+  background: var(--color-page);
+  color: var(--color-text);
+  font-family: var(--font-text);
+  font-size: var(--size-text);
+  line-height: var(--line-text);
+}
+main {
+  max-width: var(--measure);
+  margin: 0 auto;
+}
+p, li, blockquote { max-width: var(--measure); }
+h1, h2, h3 { font-weight: var(--weight-head); line-height: var(--line-head); }
+h1 { font-size: var(--size-h1); margin: 0 0 var(--space-h1-end); }
+h2 { font-size: var(--size-h2); margin: var(--space-h2-start) 0 var(--space-head-end); }
+h3 { font-size: var(--size-h3); margin: var(--space-h3-start) 0 var(--space-head-end); }
+a { color: var(--color-link); text-decoration-color: var(--link-underline); text-underline-offset: var(--link-offset); }
+small, .muted { color: var(--color-muted); }
+blockquote {
+  margin: var(--space-block) 0;
+  padding: 0 0 0 var(--space-block);
+  border-left: var(--border-quote) solid var(--color-line);
+}
+li { margin: var(--space-item) 0; }
+code, pre { font-family: var(--font-code); }
+code { font-size: var(--size-code); }
+/* Long code and links wrap inside the page. break-word, not anywhere, keeps table columns as they are. */
+code, a { overflow-wrap: break-word; }
+/* Code blocks wrap, so nothing scrolls sideways. A wide diff or SQL keeps its lines with pre.scroll. */
+pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: break-word; }
+pre.scroll { white-space: pre; overflow-x: auto; }
+img, svg { max-width: 100%; height: auto; }
+/* A table may be wider than the text: as a direct child of main, .wide uses the window and stays
+   centered on the text. */
+.wide {
+  width: calc(100vw - 2 * var(--space-page));
+  margin: var(--space-block) 0 var(--space-block) calc(50% - 50vw + var(--space-page));
+  overflow-x: auto;
+}
+/* Tables: one rounded surface with lines between rows only (picked 2026-11-26). */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 0 auto;
+  font-size: var(--size-ui);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--line-table);
+  background: var(--color-surface);
+  border: var(--border-thin) solid var(--color-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-surface);
+  overflow: hidden;
+}
+th, td {
+  padding: var(--space-row-y) var(--space-row-x);
+  vertical-align: top;
+  text-align: left;
+}
+/* A line only between rows: never on the first row, whatever comes before it (caption, colgroup),
+   and never doubling the edge under the last row or a rowspan cell. */
+tr + tr > *, :is(thead, tbody, tfoot) + :is(thead, tbody, tfoot) > tr:first-child > * {
+  border-top: var(--border-thin) solid var(--color-line);
+}
+/* Column heads are small and muted; a row head in the body stays body size and bold. */
+thead th { color: var(--color-muted); font-size: var(--size-column-head); font-weight: var(--weight-medium); }
+tbody th { font-weight: var(--weight-head); }
+/* A table inside a cell is not a second card. */
+td table, th table { font-size: inherit; box-shadow: none; }
+.num { text-align: right; white-space: nowrap; }
+/* Options or examples to compare: cards side by side, inside .wide. A status class colors the
+   card edge; the card still says its status in words. */
+.compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--compare-min), 100%), var(--compare-col-max)));
+  justify-content: center;
+  gap: var(--space-compare);
+  max-width: var(--compare-max);
+  margin: 0 auto;
+}
+.card {
+  background: var(--color-surface);
+  border: var(--border-thin) solid var(--color-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-surface);
+  padding: var(--space-card);
+  min-width: 0;
+}
+.card > :first-child { margin-top: 0; }
+.card.status-ok, .card.status-run, .card.status-ask, .card.status-block { border-left-width: var(--border-quote); }
+.card.status-ok { border-left-color: var(--status-ok); }
+.card.status-run { border-left-color: var(--status-run); }
+.card.status-ask { border-left-color: var(--status-ask); }
+.card.status-block { border-left-color: var(--status-block); }
+/* Reasons, research and rules sit folded below what Alex looks at first. */
+details > summary { cursor: pointer; color: var(--color-muted); }
+/* A status label: its word in sentence case on its tint (picked 2026-11-26). */
+.label {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: var(--size-small);
+  font-weight: var(--weight-medium);
+  line-height: var(--line-ui);
+  padding: var(--space-label-y) var(--space-label-x);
+  border-radius: var(--radius-small);
+  color: var(--color-muted);
+  background: var(--color-head);
+}
+.label.status-ok { color: var(--status-ok); background: var(--status-ok-bg); }
+.label.status-run { color: var(--status-run); background: var(--status-run-bg); }
+.label.status-ask { color: var(--status-ask); background: var(--status-ask-bg); }
+.label.status-block { color: var(--status-block); background: var(--status-block-bg); }
+/* A button in a mockup: white with a line; one .primary per screen is blue. */
+.button {
+  display: inline-block;
+  font-size: var(--size-ui);
+  font-weight: var(--weight-medium);
+  line-height: var(--line-ui);
+  padding: var(--space-button-y) var(--space-button-x);
+  border: var(--border-thin) solid var(--color-line);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-surface);
+  text-decoration: none;
+}
+.button.primary { background: var(--color-link); border-color: var(--color-link); color: var(--color-surface); }
+/* Printing drops backgrounds: the primary button keeps readable text. */
+@media print { .button.primary { color: var(--color-text); } }
+.phone{width:390px;max-width:100%;height:760px;display:block;border:1px solid var(--color-line);border-radius:12px}</style></head><body><main>
+<h1>Physio Jus: propuestas de estilo</h1>
+<p>Cuatro estilos para la misma página: servicios, horarios disponibles y botón de WhatsApp. Precios, horarios y datos del pie de página son de ejemplo. Toca "Abrir" para verla a pantalla completa.</p>
+<div class="wide"><div class="compare">
+<div class="card"><h3>1. Nocturno premium</h3><iframe class="phone" src="estilo.html?t=t1" loading="lazy"></iframe><p>El negro y dorado actual, más limpio. Exclusivo y de alta gama. <a href="estilo.html?t=t1">Abrir</a></p></div>
+<div class="card"><h3>2. Clínico claro</h3><iframe class="phone" src="estilo.html?t=t2" loading="lazy"></iframe><p>Blanco y verde azulado, como una clínica moderna. Se lee bien al sol y transmite confianza. <a href="estilo.html?t=t2">Abrir</a></p></div>
+<div class="card"><h3>3. Deportivo</h3><iframe class="phone" src="estilo.html?t=t3" loading="lazy"></iframe><p>Negro y verde lima, letras grandes. Para deportistas, gimnasio y crossfit. <a href="estilo.html?t=t3">Abrir</a></p></div>
+<div class="card"><h3>4. Cálido natural</h3><iframe class="phone" src="estilo.html?t=t4" loading="lazy"></iframe><p>Arena y terracota, formas redondas. Cercano y tranquilo; bueno para adultos mayores y rehabilitación. <a href="estilo.html?t=t4">Abrir</a></p></div>
+</div></div>
+</main></body></html>

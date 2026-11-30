@@ -1,0 +1,53 @@
+<!doctype html><html lang="es"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estilo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@400;600;700&family=Archivo+Black&family=Fraunces:ital,wght@0,600;1,500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.45;-webkit-font-smoothing:antialiased}
+.app{max-width:390px;margin:0 auto;min-height:100vh;padding:0 20px 100px}
+.top{display:flex;align-items:center;gap:12px;padding:18px 0 14px}
+.logo{width:42px;height:42px;border-radius:var(--r);display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font-family:var(--display);font-size:19px;font-style:var(--logo-style)}
+.brand{font-family:var(--display);font-size:20px;letter-spacing:var(--brand-ls);font-weight:600;text-transform:var(--brand-case)}
+.tag{font-size:12px;color:var(--muted)}
+.hero{padding:var(--hero-pad);border-radius:var(--r-lg);background:var(--hero-bg);color:var(--hero-text);margin-top:6px}
+.hero h1{font-family:var(--display);font-size:var(--h1);line-height:1.05;font-weight:var(--h1-w);text-transform:var(--h1-case);letter-spacing:var(--h1-ls)}
+.hero h1 em{color:var(--accent-2);font-style:var(--em-style)}
+.hero p{margin-top:10px;font-size:15px;opacity:.85}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pill{font-size:12px;padding:6px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-text);font-weight:600}
+.sec{margin:24px 0 10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.list{background:var(--surface);border:var(--border);border-radius:var(--r-lg);padding:4px 16px;box-shadow:var(--shadow)}
+.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.item h4{font-size:16px;font-weight:600}
+.meta{font-size:13px;color:var(--muted);margin-top:2px}
+.price{font-weight:700;color:var(--price);white-space:nowrap}
+.foot{font-size:12px;color:var(--muted);margin-top:16px}
+.fab{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:calc(100% - 40px);max-width:350px;padding:15px 0;text-align:center;border-radius:var(--r);background:var(--cta);color:var(--on-cta);font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+/* 1 Nocturno premium (current, refined) */
+.t1{--bg:#0d0c0a;--surface:#17150f;--line:#2f2a1f;--text:#f3efe6;--muted:#b3ab9b;--accent:#d6b56a;--accent-2:#d6b56a;--on-accent:#1a1409;--price:#d6b56a;--cta:#d6b56a;--on-cta:#1a1409;--hero-bg:transparent;--hero-text:#f3efe6;--hero-pad:6px 0;--pill-bg:#1f1c15;--pill-text:#e6dcc4;--border:1px solid #2f2a1f;--shadow:none;--display:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif;--h1:36px;--h1-w:600;--h1-case:none;--h1-ls:0;--em-style:italic;--brand-ls:.1em;--brand-case:uppercase;--logo-style:italic;--r:12px;--r-lg:18px}
+/* 2 Clínico claro */
+.t2{--bg:#f6f8f8;--surface:#fff;--line:#e6ecec;--text:#13292b;--muted:#5b7073;--accent:#0f766e;--accent-2:#0f766e;--on-accent:#fff;--price:#0f766e;--cta:#25d366;--on-cta:#06301a;--hero-bg:#e3f2ef;--hero-text:#13292b;--hero-pad:22px;--pill-bg:#fff;--pill-text:#0f766e;--border:1px solid #e6ecec;--shadow:0 1px 3px rgba(16,40,40,.06);--display:"DM Sans",system-ui,sans-serif;--sans:"DM Sans",system-ui,sans-serif;--h1:30px;--h1-w:700;--h1-case:none;--h1-ls:-.02em;--em-style:normal;--brand-ls:0;--brand-case:none;--logo-style:normal;--r:12px;--r-lg:16px}
+/* 3 Deportivo */
+.t3{--bg:#0b0b0b;--surface:#151515;--line:#262626;--text:#fafafa;--muted:#a3a3a3;--accent:#c6ff3d;--accent-2:#c6ff3d;--on-accent:#0b0b0b;--price:#c6ff3d;--cta:#c6ff3d;--on-cta:#0b0b0b;--hero-bg:#151515;--hero-text:#fafafa;--hero-pad:22px;--pill-bg:#262626;--pill-text:#fafafa;--border:0;--shadow:none;--display:"Archivo Black",Impact,sans-serif;--sans:Inter,system-ui,sans-serif;--h1:34px;--h1-w:400;--h1-case:uppercase;--h1-ls:-.01em;--em-style:normal;--brand-ls:0;--brand-case:uppercase;--logo-style:normal;--r:8px;--r-lg:10px}
+/* 4 Cálido natural */
+.t4{--bg:#f5efe6;--surface:#fffaf3;--line:#eadfce;--text:#3a2a20;--muted:#7d6a5b;--accent:#b5562f;--accent-2:#b5562f;--on-accent:#fff;--price:#3a2a20;--cta:#b5562f;--on-cta:#fff;--hero-bg:#ead9c3;--hero-text:#3a2a20;--hero-pad:24px;--pill-bg:#fffaf3;--pill-text:#7a3b20;--border:1px solid #eadfce;--shadow:none;--display:Fraunces,Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;--h1:32px;--h1-w:600;--h1-case:none;--h1-ls:-.01em;--em-style:italic;--brand-ls:0;--brand-case:none;--logo-style:italic;--r:999px;--r-lg:24px}
+.days{display:flex;gap:6px;margin-bottom:10px}.day{flex:1;text-align:center;padding:8px 0;border-radius:var(--r);font-size:13px;color:var(--muted);border:1px solid var(--line)}.day b{display:block;font-size:15px;color:var(--text)}.day.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}.day.on b{color:var(--on-accent)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:12px 0}.slot{text-align:center;padding:9px 0;border-radius:var(--r);border:1px solid var(--line);font-size:14px;font-weight:600}.slot.off{opacity:.3;text-decoration:line-through;font-weight:400}.slot.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+</style></head><body><div class="app">
+<div class="top"><div class="logo">PJ</div><div><div class="brand">Physio Jus</div><div class="tag">Fisioterapia a domicilio · Cali</div></div></div>
+<div class="hero"><h1>Fisioterapia <em>en tu casa</em>, de lunes a viernes.</h1><p>Valoración, rehabilitación y recuperación deportiva.</p>
+<div class="pills"><span class="pill">Cali sin recargo</span><span class="pill">60 min</span><span class="pill">Consultorio disponible</span></div></div>
+<div class="sec">Horarios disponibles · Domicilio</div>
+<div class="days"><span class="day on">Lun<b>1</b></span><span class="day">Mar<b>2</b></span><span class="day">Mié<b>3</b></span><span class="day">Jue<b>4</b></span><span class="day">Vie<b>5</b></span></div>
+<div class="list"><div class="slots"><span class="slot off">7:00</span><span class="slot on">8:30</span><span class="slot">10:00</span><span class="slot off">11:30</span><span class="slot">2:00</span><span class="slot off">3:30</span><span class="slot">5:00</span><span class="slot">6:30</span></div></div>
+<div class="foot" style="margin-top:8px">Se confirma por WhatsApp según tu barrio.</div>
+<div class="sec">Servicios</div>
+<div class="list">
+<div class="item"><div><h4>Valoración inicial</h4><div class="meta">60 min · plan de tratamiento</div></div><span class="price">$90.000</span></div>
+<div class="item"><div><h4>Rehabilitación</h4><div class="meta">60 min</div></div><span class="price">$90.000</span></div>
+<div class="item"><div><h4>Descarga muscular</h4><div class="meta">Deportistas</div></div><span class="price">$95.000</span></div>
+<div class="item"><div><h4>Bono 4 sesiones</h4><div class="meta">$81.250 c/u · 30 días</div></div><span class="price">$325.000</span></div>
+</div>
+<div class="foot">Nombre Apellido · Fisioterapeuta, Universidad X · T.P. 00000 · Aviso de privacidad</div>
+<div class="fab">Pedir Lun 1 · 8:30 por WhatsApp</div>
+</div><script>document.body.className=new URLSearchParams(location.search).get("t")||"t1"</script></body></html>
